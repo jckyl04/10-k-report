@@ -1,0 +1,26 @@
+{
+  "americas_revenue": {
+    "value_millions": 426305,
+    "source_quote": "Net Sales:\nNorth America $ 387,497 $ 426,305",
+    "section": "MD&A segment table",
+    "fiscal_year": "2025",
+    "confidence": "high",
+    "source_quote_valid": true
+  },
+  "rd_expense": {
+    "value_millions": 108521,
+    "source_quote": "Technology and infrastructure 88,544 108,521",
+    "section": "Consolidated Statements of Operations",
+    "fiscal_year": "2025",
+    "confidence": "high",
+    "source_quote_valid": true
+  },
+  "cost_of_revenue": {
+    "value_millions": 356.414,
+    "source_quote": "Cost of sales $ 326,288 $ 356,414",
+    "section": "Consolidated Statements of Operations",
+    "fiscal_year": "2025",
+    "confidence": "high",
+    "source_quote_valid": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "americas_revenue": {
+    "value_millions": null,
+    "source_quote": "Text not relevant or no Americas split available",
+    "section": "Unknown",
+    "fiscal_year": "Unknown",
+    "confidence": "medium",
+    "source_quote_valid": false
+  },
+  "rd_expense": {
+    "value_millions": 57372,
+    "source_quote": "Research and development $ 57,372 $ 43,873 $ 38,483 31 % 14 %",
+    "section": "Consolidated Statements of Operations",
+    "fiscal_year": "2025",
+    "confidence": "high",
+    "source_quote_valid": true
+  },
+  "cost_of_revenue": {
+    "value_millions": 36175,
+    "source_quote": "Cost of revenue $ 36,175 $ 30,161 $ 25,959 20 % 16 %",
+    "section": "Consolidated Statements of Operations",
+    "fiscal_year": "2025",
+    "confidence": "high",
+    "source_quote_valid": true
+  }
+}

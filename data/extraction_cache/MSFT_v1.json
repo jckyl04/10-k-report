@@ -1,0 +1,16 @@
+{
+  "americas_revenue": {
+    "value": null,
+    "source": "null"
+  },
+  "rd_expense": {
+    "value": 32488,
+    "source": "Research and development"
+  },
+  "cost_of_revenue": {
+    "value": 87831,
+    "source": "Cost of revenue"
+  },
+  "company_identified": "Microsoft Corporation",
+  "notes": "Values extracted directly in millions as stated in the income statement."
+}

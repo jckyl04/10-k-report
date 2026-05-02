@@ -1,0 +1,19 @@
+{
+  "americas_revenue": {
+    "value": null,
+    "source": "Americas segment not detailed in provided text",
+    "confidence": "low",
+    "validation_flag": "Value None outside plausible range for americas_revenue"
+  },
+  "rd_expense": {
+    "value": null,
+    "source": "Based on the provided financial data for the company, the Research and Development expense for the most recent full fiscal year (Fiscal Year Ended January 31, 2025) is as follows:\n\n- **Research and De",
+    "confidence": "low",
+    "validation_flag": "Value None outside plausible range for rd_expense"
+  },
+  "cost_of_revenue": {
+    "value": 8643,
+    "source": "Total cost of revenues",
+    "confidence": "high"
+  }
+}

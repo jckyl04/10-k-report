@@ -1,0 +1,16 @@
+{
+  "americas_revenue": {
+    "value": 426305,
+    "source": "North America"
+  },
+  "rd_expense": {
+    "value": 108521,
+    "source": "Technology and infrastructure"
+  },
+  "cost_of_revenue": {
+    "value": 356414,
+    "source": "Cost of sales"
+  },
+  "company_identified": "Amazon.com, Inc.",
+  "notes": "All values were in millions as stated in the document."
+}

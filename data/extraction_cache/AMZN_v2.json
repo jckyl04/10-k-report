@@ -1,0 +1,14 @@
+{
+  "americas_revenue": {
+    "value": 426305,
+    "source": "North America"
+  },
+  "rd_expense": {
+    "value": null,
+    "source": "{\"value\": 108,521, \"source\": \"Technology and infrastructure\"}"
+  },
+  "cost_of_revenue": {
+    "value": null,
+    "source": "{\n  \"value\": 356,414,\n  \"source\": \"Cost of sales\"\n}"
+  }
+}

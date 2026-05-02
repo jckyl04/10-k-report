@@ -1,0 +1,18 @@
+{
+  "americas_revenue": {
+    "value": 178353,
+    "source": "Americas",
+    "confidence": "high"
+  },
+  "rd_expense": {
+    "value": 34550,
+    "source": "Research and development",
+    "confidence": "high"
+  },
+  "cost_of_revenue": {
+    "value": null,
+    "source": "{\n  \"value\": 220,960,\n  \"source\": \"Total cost of sales\",\n  \"confidence\": \"high\"\n}",
+    "confidence": "low",
+    "validation_flag": "Value None outside plausible range for cost_of_revenue"
+  }
+}

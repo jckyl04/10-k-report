@@ -1,0 +1,19 @@
+{
+  "americas_revenue": {
+    "value": null,
+    "source": "Based on the instructions provided, it is clear that the document does not include a specific figure for revenue from the Americas or North America segment for the companies you are interested in. Mos",
+    "confidence": "low",
+    "validation_flag": "Value None outside plausible range for americas_revenue"
+  },
+  "rd_expense": {
+    "value": 32488,
+    "source": "Research and development",
+    "confidence": "high"
+  },
+  "cost_of_revenue": {
+    "value": null,
+    "source": "The text provided does not contain explicit information about Microsoft's \"Cost of revenue\" for the full fiscal year ended June 30, 2025. Please provide relevant financial statement details or look up",
+    "confidence": "low",
+    "validation_flag": "Value None outside plausible range for cost_of_revenue"
+  }
+}

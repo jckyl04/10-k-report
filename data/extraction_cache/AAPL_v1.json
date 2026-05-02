@@ -1,0 +1,16 @@
+{
+  "americas_revenue": {
+    "value": 178353,
+    "source": "Americas"
+  },
+  "rd_expense": {
+    "value": 34550,
+    "source": "Research and development"
+  },
+  "cost_of_revenue": {
+    "value": 220960,
+    "source": "Total cost of sales"
+  },
+  "company_identified": "Apple Inc.",
+  "notes": "Cost of sales value is the sum of Products (194116) and Services (26844) cost of sales."
+}

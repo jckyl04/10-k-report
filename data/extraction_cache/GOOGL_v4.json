@@ -1,0 +1,26 @@
+{
+  "americas_revenue": {
+    "value_millions": 194.229,
+    "source_quote": "United States $ 146,286 $ 170,447 $ 194,229",
+    "section": "Note 2 - Revenues by Geography",
+    "fiscal_year": "2025",
+    "confidence": "high",
+    "source_quote_valid": true
+  },
+  "rd_expense": {
+    "value_millions": 61087,
+    "source_quote": "Research and development expenses $ 61,087",
+    "section": "Consolidated Statements of Operations - Operating Expenses",
+    "fiscal_year": "2025",
+    "confidence": "high",
+    "source_quote_valid": true
+  },
+  "cost_of_revenue": {
+    "value_millions": 162535,
+    "source_quote": "Total cost of revenues $ 146,306 $ 162,535",
+    "section": "Consolidated Statements of Operations",
+    "fiscal_year": "2025",
+    "confidence": "high",
+    "source_quote_valid": true
+  }
+}

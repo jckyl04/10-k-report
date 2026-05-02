@@ -1,0 +1,26 @@
+{
+  "americas_revenue": {
+    "value_millions": null,
+    "source_quote": "Revenue, classified by the major geographic areas in which our customers were located, was as follows:\n(In millions)\nYear Ended June 30, 2025 2024 2023\nUnited States (a) $ 144,546 $ 124,704 $ 106,744",
+    "section": "Note on Revenue by Geographic Area",
+    "fiscal_year": "2025",
+    "confidence": "medium",
+    "source_quote_valid": false
+  },
+  "rd_expense": {
+    "value_millions": 32488,
+    "source_quote": "Research and development $ 32,488 $ 29,510 10%",
+    "section": "Operating Expenses",
+    "fiscal_year": "2025",
+    "confidence": "high",
+    "source_quote_valid": true
+  },
+  "cost_of_revenue": {
+    "value_millions": 87831,
+    "source_quote": "Total cost of revenue 87,831 74,114 65,863",
+    "section": "Consolidated Statements of Operations",
+    "fiscal_year": "2025",
+    "confidence": "high",
+    "source_quote_valid": true
+  }
+}

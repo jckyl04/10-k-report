@@ -1,0 +1,16 @@
+{
+  "americas_revenue": {
+    "value": 14120,
+    "source": "Americas"
+  },
+  "rd_expense": {
+    "value": 4294,
+    "source": "Research and development"
+  },
+  "cost_of_revenue": {
+    "value": 2551,
+    "source": "Cost of revenue"
+  },
+  "company_identified": "Adobe Inc.",
+  "notes": "All values directly given in millions USD; no conversion required."
+}

@@ -1,0 +1,26 @@
+{
+  "americas_revenue": {
+    "value_millions": null,
+    "source_quote": "No clean Americas split \u2014 record null if this is Intel's report",
+    "section": "Not Applicable",
+    "fiscal_year": "2025",
+    "confidence": "medium",
+    "source_quote_valid": false
+  },
+  "rd_expense": {
+    "value_millions": 13800,
+    "source_quote": "R&D expenses were $13.8 billion in 2025",
+    "section": "R&D and IP",
+    "fiscal_year": "2025",
+    "confidence": "high",
+    "source_quote_valid": true
+  },
+  "cost_of_revenue": {
+    "value_millions": 55067,
+    "source_quote": "Net revenue, cost of sales and operating expenses and operating income (loss) for each annual period presented were as follows: Year Ended (In Millions) Dec 27, 2025... Cost of sales and operating expenses 22,911 13,497 36,408 28,144 3,299 5,518 (18,302) 55,067",
+    "section": "Consolidated Statements of Operations",
+    "fiscal_year": "2025",
+    "confidence": "high",
+    "source_quote_valid": true
+  }
+}

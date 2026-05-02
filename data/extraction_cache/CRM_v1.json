@@ -1,0 +1,16 @@
+{
+  "americas_revenue": {
+    "value": 25143,
+    "source": "Americas"
+  },
+  "rd_expense": {
+    "value": 5493,
+    "source": "Research and development"
+  },
+  "cost_of_revenue": {
+    "value": 8643,
+    "source": "Cost of revenues"
+  },
+  "company_identified": "Salesforce, Inc.",
+  "notes": "No unit conversions necessary as values are provided in millions."
+}

@@ -1,0 +1,26 @@
+{
+  "americas_revenue": {
+    "value_millions": 61.257,
+    "source_quote": "United States $ 61,257 $ 26,966 $ 8,292",
+    "section": "Notes to the Consolidated Financial Statements",
+    "fiscal_year": "2025",
+    "confidence": "high",
+    "source_quote_valid": true
+  },
+  "rd_expense": {
+    "value_millions": 12914,
+    "source_quote": "Research and development 12,914 8,675 7,339",
+    "section": "Consolidated Statements of Income",
+    "fiscal_year": "2025",
+    "confidence": "high",
+    "source_quote_valid": true
+  },
+  "cost_of_revenue": {
+    "value_millions": 32639,
+    "source_quote": "Cost of revenue 32,639 16,621 11,618",
+    "section": "Consolidated Statements of Income",
+    "fiscal_year": "2025",
+    "confidence": "high",
+    "source_quote_valid": true
+  }
+}

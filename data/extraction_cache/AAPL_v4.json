@@ -1,0 +1,26 @@
+{
+  "americas_revenue": {
+    "value_millions": 178353,
+    "source_quote": "Net sales $ 178,353 $ 111,032 $ 64,377 $ 28,703 $ 33,696 $ \u2014 $ 416,161",
+    "section": "Note 13 \u2013 Segment Information and Geographic Data",
+    "fiscal_year": "2025",
+    "confidence": "high",
+    "source_quote_valid": true
+  },
+  "rd_expense": {
+    "value_millions": 34550,
+    "source_quote": "Research and development 34,550 31,370 29,915",
+    "section": "Consolidated Statements of Operations",
+    "fiscal_year": "2025",
+    "confidence": "high",
+    "source_quote_valid": true
+  },
+  "cost_of_revenue": {
+    "value_millions": 220960,
+    "source_quote": "Cost of sales:\nProducts 194,116\nServices 26,844\nTotal cost of sales 220,960",
+    "section": "Consolidated Statements of Operations",
+    "fiscal_year": "2025",
+    "confidence": "high",
+    "source_quote_valid": true
+  }
+}

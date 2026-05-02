@@ -1,0 +1,19 @@
+{
+  "americas_revenue": {
+    "value": null,
+    "source": "To extract the revenue figure for Adobe's \"Americas\" geographic segment, we need specific reference to the \"Americas\" revenue, which is not provided in the text you've posted. As the description does ",
+    "confidence": "low",
+    "validation_flag": "Value None outside plausible range for americas_revenue"
+  },
+  "rd_expense": {
+    "value": null,
+    "source": "To proceed with extracting the Research and Development expense for the most recent full fiscal year, I need relevant financial information such as the income statement from the mentioned companies. T",
+    "confidence": "low",
+    "validation_flag": "Value None outside plausible range for rd_expense"
+  },
+  "cost_of_revenue": {
+    "value": 2550,
+    "source": "Cost of revenue",
+    "confidence": "high"
+  }
+}

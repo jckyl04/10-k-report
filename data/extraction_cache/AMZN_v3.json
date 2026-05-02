@@ -1,0 +1,19 @@
+{
+  "americas_revenue": {
+    "value": null,
+    "source": "North America segment net sales",
+    "confidence": "low",
+    "validation_flag": "Value None outside plausible range for americas_revenue"
+  },
+  "rd_expense": {
+    "value": null,
+    "source": "{\n  \"value\": 108,521,\n  \"source\": \"Technology and infrastructure\",\n  \"confidence\": \"high\"\n}",
+    "confidence": "low",
+    "validation_flag": "Value None outside plausible range for rd_expense"
+  },
+  "cost_of_revenue": {
+    "value": 356414,
+    "source": "Cost of sales",
+    "confidence": "high"
+  }
+}

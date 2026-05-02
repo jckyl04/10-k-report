@@ -1,0 +1,26 @@
+{
+  "americas_revenue": {
+    "value_millions": 25143,
+    "source_quote": "Revenues by geographical region consisted of the following (in millions): Fiscal Year Ended January 31, 2025 Americas $ 25,143",
+    "section": "Total Revenue by Geographic Locations",
+    "fiscal_year": "2025",
+    "confidence": "high",
+    "source_quote_valid": true
+  },
+  "rd_expense": {
+    "value_millions": 5493,
+    "source_quote": "Research and development $ 5,493",
+    "section": "Consolidated Statements of Operations",
+    "fiscal_year": "2025",
+    "confidence": "high",
+    "source_quote_valid": true
+  },
+  "cost_of_revenue": {
+    "value_millions": 8643,
+    "source_quote": "Total cost of revenues 8,643 8,541 8,360",
+    "section": "Consolidated Statements of Operations",
+    "fiscal_year": "2025",
+    "confidence": "high",
+    "source_quote_valid": true
+  }
+}

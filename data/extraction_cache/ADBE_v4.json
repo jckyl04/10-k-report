@@ -1,0 +1,26 @@
+{
+  "americas_revenue": {
+    "value_millions": 14.12,
+    "source_quote": "Total Americas 14,120 12,891 11,654",
+    "section": "Notes to Consolidated Financial Statements",
+    "fiscal_year": "2025",
+    "confidence": "high",
+    "source_quote_valid": true
+  },
+  "rd_expense": {
+    "value_millions": 4294,
+    "source_quote": "Research and development $ 4,294 $ 3,944 $ 3,473 9 %",
+    "section": "Consolidated Statements of Operations - Operating Expenses",
+    "fiscal_year": "2025",
+    "confidence": "high",
+    "source_quote_valid": true
+  },
+  "cost_of_revenue": {
+    "value_millions": 2551,
+    "source_quote": "Cost of revenue: Subscription 2,027 Product 23 Services and other 501 Total cost of revenue 2,551",
+    "section": "Consolidated Statements of Income",
+    "fiscal_year": "2025",
+    "confidence": "high",
+    "source_quote_valid": true
+  }
+}

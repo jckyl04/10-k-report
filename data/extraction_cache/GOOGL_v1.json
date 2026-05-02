@@ -1,0 +1,16 @@
+{
+  "americas_revenue": {
+    "value": 218.131,
+    "source": "United States"
+  },
+  "rd_expense": {
+    "value": 61.087,
+    "source": "Research and development"
+  },
+  "cost_of_revenue": {
+    "value": 162.535,
+    "source": "Cost of revenues"
+  },
+  "company_identified": "Alphabet Inc.",
+  "notes": "americas_revenue is from 'United States' section, rd_expense and cost_of_revenue taken directly from the consolidated statements, values are already in millions."
+}

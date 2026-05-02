@@ -1,0 +1,18 @@
+{
+  "americas_revenue": {
+    "value": null,
+    "source": "Based on the instructions provided, the task is to extract revenue figures from documents of specific companies for a North American or Americas segment. It appears that the attached text is from NVID",
+    "confidence": "low",
+    "validation_flag": "Value None outside plausible range for americas_revenue"
+  },
+  "rd_expense": {
+    "value": 12914,
+    "source": "Research and development",
+    "confidence": "high"
+  },
+  "cost_of_revenue": {
+    "value": 32639,
+    "source": "Cost of revenue",
+    "confidence": "high"
+  }
+}
